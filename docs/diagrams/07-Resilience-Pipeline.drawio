@@ -1,0 +1,21 @@
+Request
+
+↓
+
+Retry
+
+↓
+
+Timeout
+
+↓
+
+Circuit Breaker
+
+↓
+
+Fallback
+
+↓
+
+Provider

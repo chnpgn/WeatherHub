@@ -1,0 +1,21 @@
+Client
+
+↓
+
+Authentication Middleware
+
+↓
+
+JWT Validation
+
+↓
+
+Authorization
+
+↓
+
+Policies
+
+↓
+
+Controller

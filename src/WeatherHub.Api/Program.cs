@@ -1,4 +1,5 @@
 using OpenTelemetry.Exporter;
+using OpenTelemetry.Metrics;
 using OpenTelemetry.Resources;
 using OpenTelemetry.Trace;
 using Serilog;
@@ -76,6 +77,14 @@ builder.Services.AddOpenTelemetry()
                 options.Endpoint = new Uri("http://localhost:4317");
                 options.Protocol = OtlpExportProtocol.Grpc;
             });
+    })
+    .WithMetrics(metrics =>
+    {
+        metrics
+            .AddAspNetCoreInstrumentation()
+            .AddHttpClientInstrumentation()
+            .AddMeter("WeatherHub")
+            .AddOtlpExporter();
     });
 
 var app = builder.Build();

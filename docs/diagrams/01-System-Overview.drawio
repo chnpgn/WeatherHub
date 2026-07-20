@@ -1,0 +1,29 @@
+                        Client
+
+                           │
+
+                           ▼
+
+                 WeatherHub.Api
+
+                           │
+
+            ┌──────────────┴──────────────┐
+
+            │                             │
+
+            ▼                             ▼
+
+    Memory Cache                  HttpClient
+
+                                          │
+
+                                          ▼
+
+                                FakeWeather.Api
+
+                                          │
+
+                                          ▼
+
+                                      Jaeger

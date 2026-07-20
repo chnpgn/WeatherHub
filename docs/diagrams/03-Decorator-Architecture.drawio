@@ -1,0 +1,25 @@
+                 IWeatherProvider
+
+                        ▲
+
+                        │
+
+          LoggingWeatherProvider
+
+                        ▲
+
+                        │
+
+         FallbackWeatherProvider
+
+                        ▲
+
+                        │
+
+          CachedWeatherProvider
+
+                        ▲
+
+                        │
+
+           HttpWeatherProvider

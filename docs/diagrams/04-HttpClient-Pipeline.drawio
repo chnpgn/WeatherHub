@@ -1,0 +1,29 @@
+Controller
+
+↓
+
+HttpWeatherProvider
+
+↓
+
+Typed HttpClient
+
+↓
+
+Correlation Handler
+
+↓
+
+Timing Handler
+
+↓
+
+Resilience Handler
+
+↓
+
+SocketsHttpHandler
+
+↓
+
+FakeWeather.Api

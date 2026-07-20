@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="FakeWeather.Api/FakeWeather.Api.csproj" />
-  <Project Path="WeatherHub.Api/WeatherHub.Api.csproj" />
+  <Project Path="src/FakeWeather.Api/FakeWeather.Api.csproj" />
+  <Project Path="src/WeatherHub.Api/WeatherHub.Api.csproj" />
 </Solution>

@@ -1,0 +1,45 @@
+                 Browser
+
+                     │
+
+               ASP.NET Core
+
+                     │
+
+      Middleware Pipeline
+
+                     │
+
+               Controllers
+
+                     │
+
+         IWeatherProvider
+
+                     │
+
+          Decorator Chain
+
+                     │
+
+       Typed HttpClientFactory
+
+                     │
+
+      Delegating Handlers
+
+                     │
+
+      Resilience Pipeline
+
+                     │
+
+          FakeWeather.Api
+
+                     │
+
+          OpenTelemetry
+
+                     │
+
+                Jaeger

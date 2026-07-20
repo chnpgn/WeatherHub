@@ -1,0 +1,49 @@
+Browser
+
+↓
+
+Kestrel
+
+↓
+
+Middleware
+
+↓
+
+Routing
+
+↓
+
+Controller
+
+↓
+
+Logging Decorator
+
+↓
+
+Fallback Decorator
+
+↓
+
+Caching Decorator
+
+↓
+
+Provider
+
+↓
+
+Delegating Handler
+
+↓
+
+Resilience
+
+↓
+
+FakeWeather.Api
+
+↓
+
+Response
