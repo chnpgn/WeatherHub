@@ -1,0 +1,8 @@
+@WeatherHub.Api_HostAddress = http://localhost:5090
+
+GET {{WeatherHub.Api_HostAddress}}/weather/Mombasa
+Accept: application/json
+
+###
+
+GET {{WeatherHub.Api_HostAddress}}/trace

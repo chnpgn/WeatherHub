@@ -1,0 +1,6 @@
+@FakeWeather.Api_HostAddress = http://localhost:5204
+
+GET {{FakeWeather.Api_HostAddress}}/weather/Nairobi
+Accept: application/json
+
+###
